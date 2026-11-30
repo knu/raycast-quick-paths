@@ -1,5 +1,13 @@
 # Quick Paths Changelog
 
+## [1.0.3] - 2026-12-01
+
+### Changed
+
+- Build the macOS extensions with Raycast API 2.13.1 and Vicinae API 0.30.1.
+- Use TypeScript 7.0.2 for standalone type checks.
+- Update the lint tooling to replace minimatch 10.2.6 with 11.0.9, fixing GHSA-g3hv-75wg-m249 in the development dependencies.
+
 ## [1.0.2] - 2026-10-11
 
 ### Changed
