@@ -56,7 +56,8 @@
     "@types/node": "^26.6.6",
     "@vicinae/api": "^0.30.1",
     "eslint": "^10.15.0",
-    "typescript": "^7.0.2"
+    "typescript": "^5.9.3",
+    "typescript-native": "npm:typescript@7.0.2"
   },
   "scripts": {
     "build": "ray build -e dist -o dist/raycast",
@@ -64,7 +65,7 @@
     "dev": "ray develop",
     "dev:vicinae": "vici develop",
     "lint": "eslint src",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "node node_modules/typescript-native/bin/tsc --noEmit",
     "test": "node --experimental-test-module-mocks --test tests/*.test.mjs",
     "update:qpath": "sh scripts/update-qpath-assets.sh"
   }
